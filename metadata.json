@@ -1,0 +1,14 @@
+{
+  "KPlugin": {
+    "Name": "Quadfloat",
+    "Description": "Snap the active window to a quadrant or half but leave it floating",
+    "Icon": "preferences-system-windows",
+    "Authors": [{ "Name": "Michael Lohrer" }],
+    "Id": "quadfloat",
+    "Version": "0.1",
+    "License": "MIT"
+  },
+  "X-Plasma-API": "javascript",
+  "X-Plasma-MainScript": "code/main.js",
+  "KPackageStructure": "KWin/Script"
+}
